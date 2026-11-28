@@ -173,7 +173,7 @@ const victor = {
 
 </div>
 
-> **Replace `YOUR_BEST_REPOSITORY` with one of your actual repositories.**
+
 
 ---
 
