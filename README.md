@@ -130,8 +130,7 @@ const victor = {
 # 📊 GitHub Statistics
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=OTIENO272&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&title_color=10B981&icon_color=10B981&text_color=ffffff&bg_color=0d1117&cache_seconds=86400"/>
+<a href="https://www.githubstats.tech"><img alt="OTIENO272's GitHub Stats" src="https://www.githubstats.tech/api/card?username=OTIENO272&theme=catppuccin-mocha&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1" /></a>
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OTIENO272&layout=compact&theme=github_dark&hide_border=true&title_color=10B981&text_color=ffffff&bg_color=0d1117&cache_seconds=86400"/>
 
