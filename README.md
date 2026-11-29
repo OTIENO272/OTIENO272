@@ -158,11 +158,11 @@ const victor = {
 
 <div align="center">
 
-<a href="https://github.com/OTIENO272/portfolioupdate">
+<a href="https://github.com/OTIENO272/chuohub">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=OTIENO272&repo=chuohub&theme=github_dark&hide_border=true&bg_color=0d1117"/>
 </a>
 
-<a href="https://github.com/OTIENO272">
+<a href="https://github.com/OTIENO272/tibahub">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=OTIENO272&repo=tibahub&theme=github_dark&hide_border=true&bg_color=0d1117"/>
 </a>
 
