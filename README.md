@@ -1,326 +1,236 @@
-
-
-
- <div align="center">
+<div align="center">
 
 # 👋 Hi, I'm Victor Odhiambo
 
+### Full-Stack Software Engineer • Android Developer • AI Enthusiast
 
-### Tech Enthusiast
+<img src="https://readme-typing-svg.vercel.app?font=Space+Mono&weight=600&size=18&duration=3500&pause=1000&color=10B981&center=true&vCenter=true&width=700&lines=Building+Scalable+Full-Stack+Systems;Founder+%40+Velonith+Labs;Android+%26+Cross-Platform+Developer;AI+%26+Cloud-Native+Engineering;Design-First+Software+Architecture" alt="Typing SVG" />
 
-<img src="https://readme-typing-svg.vercel.app?font=Space+Mono&weight=600&size=18&duration=3500&pause=1000&color=10B981&center=true&vCenter=true&width=700&lines=Building+Scalable+Software;AI+%26+Machine+Learning+Developer;Full-Stack+Web+Engineer;Android+Application+Developer;Cybersecurity+Enthusiast;Always+Learning+Something+New" />
+<br/>
 
-<br>
-
-[![Profile Views](https://komarev.com/ghpvc/?username=OTIENO272&label=Profile+Views&color=10B981&style=flat-square)](https://github.com/OTIENO272)
-[![Followers](https://img.shields.io/github/followers/OTIENO272?style=flat-square&logo=github&color=10B981)](https://github.com/OTIENO272?tab=followers)
-[![Stars](https://img.shields.io/github/stars/OTIENO272?affiliations=OWNER&style=flat-square&logo=github&color=10B981)](https://github.com/OTIENO272)
-[![Open To Work](https://img.shields.io/badge/Open%20to-Work-10B981?style=flat-square&logo=linkedin&logoColor=white)](mailto:otieno272@gmail.com)
+<img src="https://komarev.com/ghpvc/?username=OTIENO272&label=Profile%20Views&color=10B981&style=flat-square" alt="Profile Views" />
+<a href="https://github.com/OTIENO272?tab=followers">
+<img src="https://img.shields.io/github/followers/OTIENO272?style=flat-square&logo=github&color=10B981" alt="Followers" />
+</a>
+<a href="https://github.com/OTIENO272?tab=repositories">
+<img src="https://img.shields.io/github/stars/OTIENO272?affiliations=OWNER&style=flat-square&logo=github&color=10B981" alt="GitHub Stars" />
+</a>
+<a href="mailto:otieno272@gmail.com">
+<img src="https://img.shields.io/badge/Open%20to-Opportunities-10B981?style=flat-square&logo=linkedin&logoColor=white" alt="Open to Opportunities" />
+</a>
 
 </div>
 
 ---
 
-# 💫 About Me
+## 💫 About Me
+
+I'm a passionate software engineer focused on building scalable, practical, and user-centered digital solutions across web, mobile, and cloud environments.
+
+I enjoy transforming complex problems into elegant software architectures, developing full-stack applications, and exploring how artificial intelligence can improve everyday workflows.
 
 ```javascript
 const victor = {
-    role: "AI & Full-Stack Software Engineer",
-
-    currentlyLearning: [
-        "Artificial Intelligence",
-        "Machine Learning",
-        "Deep Learning",
-        "Cloud Engineering"
-    ],
+    name: "Victor Odhiambo",
+    role: "Full-Stack & Mobile Software Engineer",
+    startup: "Velonith Labs — Code Without Boundaries",
+    education: "B.Sc. Computer Science @ Kisii University",
 
     languages: [
-        "JavaScript",
-        "TypeScript",
         "Python",
+        "TypeScript",
+        "JavaScript",
         "Java",
         "Kotlin",
-        "PHP",
-        "C#"
+        "SQL"
     ],
 
     interests: [
-        "Software Engineering",
-        "Artificial Intelligence",
-        "Cybersecurity",
+        "Full-Stack Engineering",
         "Android Development",
-        "Game Development"
+        "Artificial Intelligence & LLMs",
+        "Cloud-Native Architecture",
+        "System Design & Microservices",
+        "Application Security"
     ],
 
-    hobbies: [
-        "Gaming",
-        "Open Source",
-        "Learning New Technologies"
-    ],
+    workflow: "Wireframe → Architect → Build → Test → Deploy",
 
-    motto: "Build • Break • Learn • Improve"
+    motto: "Code Without Boundaries"
 };
+
+console.log("Building the future, one line at a time.");
 ```
 
 ---
 
-# 🚀 What I'm Working On
+## 🚀 What I'm Working On
 
-- 🤖 Building AI-powered applications
-- 📱 Developing Android applications using Kotlin
-- 🌐 Creating scalable full-stack web systems
-- ☁️ Learning cloud-native architecture
-- 🔐 Exploring offensive and defensive cybersecurity
-- 📚 Contributing to open-source projects
-
----
-
-# 🛠 Tech Stack
-
-## Frontend
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,tailwind,bootstrap,nextjs" />
-
-</p>
-
-## Backend
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,python,php,java,spring" />
-
-</p>
-
-## Mobile
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java,firebase" />
-
-</p>
-
-## Databases
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,supabase" />
-
-</p>
-
-## Cloud & DevOps
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,github,nginx" />
-
-</p>
-
-## Design & Tools
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=figma,postman,vscode,blender,unity,unreal" />
-
-</p>
+- 🏢 **Velonith Labs** — Leading product engineering and building modern SaaS solutions for project management and time tracking.
+- 🏥 **TibaHub** — Developing a full-stack hospital management system using FastAPI, PostgreSQL, Docker, and React/TypeScript.
+- 🎓 **ChuoHub & UniversityManagement** — Architecting university-focused platforms with native Android applications and Python FastAPI/MySQL backends.
+- 🤖 **AI Integration** — Exploring LLMs, AI workflows, and intelligent application features.
+- ☁️ **Cloud Engineering** — Deepening my knowledge of containerization, deployment pipelines, infrastructure, and scalable API design.
 
 ---
 
-# 📊 GitHub Statistics
-![OTIENO272's Stats](https://github-readme-stats.vercel.app/api?username=OTIENO272&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
-![OTIENO272's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=OTIENO272&theme=vue-dark&show_icons=true&hide_border=true&layout=compact)
+## 🛠️ Tech Stack
+
+### 🎨 Frontend & UI
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite" />
+</p>
+
+### ⚙️ Backend & Desktop
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,java,electron" />
+</p>
+
+### 📱 Mobile Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java" />
+</p>
+
+### 🗄️ Databases & Cloud
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,aws,git,github,linux" />
+</p>
+
+### 🎨 Design & Prototyping
+
+<p>
+<img src="https://skillicons.dev/icons?i=figma" />
+</p>
+
+**Additional Tools:** Penpot • Excalidraw • Draw.io • UML • REST APIs
 
 ---
 
-# 🔥 Contribution Streak
+## 🚀 Featured Projects
+
+### 🏥 TibaHub
+A full-stack hospital management platform designed to streamline healthcare operations and improve information management.
+
+**Technologies:** Python • FastAPI • PostgreSQL • React • TypeScript • Docker
+
+### 🎓 ChuoHub
+A university-focused digital platform integrating mobile experiences with backend services.
+
+**Technologies:** Kotlin • Android • Python • FastAPI • MySQL
+
+### 🏫 UniversityManagement
+A university management solution combining native Android development with backend API architecture.
+
+**Technologies:** Java • Kotlin • Android • FastAPI • MySQL
+
+### 🏢 Velonith Labs
+A software engineering initiative focused on building scalable digital products, SaaS platforms, and modern software solutions.
+
+**Focus:** SaaS • Full-Stack Development • Product Engineering • Cloud-Native Systems
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=OTIENO272&theme=github-dark-blue&hide_border=true&background=0d1117&ring=10B981&fire=10B981&currStreakLabel=10B981"/>
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=OTIENO272&show_icons=true&theme=dark&bg_color=0d1117&title_color=10B981&icon_color=10B981&text_color=c9d1d9&hide_border=true&include_all_commits=true" alt="Victor's GitHub Stats" />
+
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OTIENO272&layout=compact&theme=dark&bg_color=0d1117&title_color=10B981&text_color=c9d1d9&hide_border=true" alt="Most Used Languages" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=OTIENO272&theme=dark&background=0d1117&ring=10B981&fire=10B981&currStreakLabel=10B981&hide_border=true" alt="GitHub Contribution Streak" />
 
 </div>
 
 ---
 
-# 📈 Contribution Graph
-# 🏆 GitHub Trophies
+## 📈 Contribution Graph
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=OTIENO272&theme=darkhub&no-frame=true&no-bg=true&margin-w=12&column=4"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=OTIENO272&bg_color=0d1117&color=10B981&line=10B981&point=ffffff&area=true&hide_border=true" alt="GitHub Contribution Activity Graph" />
 
 </div>
 
 ---
 
-# 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/OTIENO272/chuohub">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=OTIENO272&repo=chuohub&theme=github_dark&hide_border=true&bg_color=0d1117"/>
-</a>
-
-<a href="https://github.com/OTIENO272/tibahub">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=OTIENO272&repo=tibahub&theme=github_dark&hide_border=true&bg_color=0d1117"/>
-</a>
-
-</div>
-
-
-
----
-
-# 📈 Professional Skills
-
-| Skill | Level |
-|:-----------------------------|:------------------------------------:|
-| 🌐 Frontend Development | █████████░ 90% |
-| ⚙️ Backend Development | █████████░ 90% |
-| 📱 Android Development | ████████░░ 80% |
-| 🤖 Artificial Intelligence | ███████░░░ 70% |
-| 🔐 Cybersecurity | ███████░░░ 70% |
-| ☁️ Cloud Computing | ███████░░░ 70% |
-| 🗄 Database Design | █████████░ 90% |
-| 🎮 Game Development | ██████░░░░ 60% |
-
----
-
-# 🌱 Currently Learning
-
-```text
-✓ Artificial Intelligence
-
-✓ Machine Learning
-
-✓ Deep Learning
-
-✓ Cloud Architecture
-
-✓ Kubernetes
-
-✓ Docker
-
-✓ Advanced System Design
-
-✓ Ethical Hacking
-```
-
----
-
-# 🎯 2026 Goals
-
-- ✅ Contribute to major Open Source projects
-- 🤖 Build production-ready AI applications
-- 📱 Publish Android apps on Google Play
-- ☁️ Earn AWS Cloud certifications
-- 🚀 Launch a SaaS platform
-- 🌍 Collaborate with developers worldwide
-
----
-
-# 📊 Weekly Development Focus
-
-```text
-Backend Development      ████████████░░░░ 75%
-
-Frontend Development     ██████████░░░░░░ 65%
-
-Android Development      ████████░░░░░░░░ 55%
-
-Machine Learning         ███████░░░░░░░░░ 45%
-
-Cybersecurity            ██████░░░░░░░░░░ 40%
-```
-
----
-
-# 💻 Development Environment
+## 💻 Development Environment
 
 ```yaml
-OS: Ubuntu Linux
+Operating System:
+  - Ubuntu Linux
+  - Windows (Dual-Boot)
 
-Editor: VS Code
+Editors & IDEs:
+  - Visual Studio Code
+  - Eclipse IDE
+  - Android Studio
 
-Terminal: Bash
+Shell:
+  - Zsh
+  - Conda
 
-Browser: Firefox
+Runtimes:
+  - Python 3.12
+  - Node.js 24
+  - Java 17
 
-Version Control: Git
+Design & Architecture:
+  - Figma
+  - Penpot
+  - Excalidraw
+  - Draw.io
+  - UML
 
-Containerization: Docker
-
-Cloud: AWS
-
-Database: PostgreSQL
-
-API Testing: Postman
+Containers & Databases:
+  - Docker
+  - PostgreSQL
+  - MySQL
+  - MongoDB Atlas
 ```
 
 ---
 
-# 🏅 Certifications (In Progress)
+## 🎯 2026 Focus & Goals
 
-- 🎓 AWS Cloud Practitioner
-- 🤖 Machine Learning Specialization
-- 🔐 Google Cybersecurity Professional Certificate
-- ☁️ Docker & Kubernetes
-- 📱 Advanced Android Development
+- 🚀 Scale Velonith Labs products and ship production-ready SaaS applications.
+- 🤖 Build and deploy end-to-end AI-integrated web applications.
+- 📱 Publish native Android applications on Google Play.
+- ☁️ Earn AWS Certified Cloud Practitioner certification.
+- 🌍 Contribute to open-source developer tools and projects.
+- 🏗️ Strengthen expertise in distributed systems, microservices, and cloud infrastructure.
+- 🔐 Improve application security and software engineering practices.
 
 ---
 
-# 🤝 Let's Connect
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, collaborating on meaningful projects, exploring innovative technologies, and building solutions that make a difference.
 
 <div align="center">
 
 <a href="mailto:otieno272@gmail.com">
-<img src="https://img.shields.io/badge/Email-10B981?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/victor-odhiambo-58163a3b8">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/Email-Contact%20Me-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 <a href="https://github.com/OTIENO272">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
-<a href="https://twitter.com/OtienoVictor">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x"/>
-</a>
+<br/><br/>
 
-<a href="https://otieno272.github.io/portfolioupdate/">
-<img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+### 💡 Developer Philosophy
 
-</div>
+> "First, solve the problem. Then, write the code." — John Johnson
 
----
+### 🚀 Code Without Boundaries.
 
-# 💬 Favorite Quote
-
-<div align="center">
-
-> **"First, solve the problem. Then, write the code."**  
-> — John Johnson
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:065f46,100:10B981&height=120&section=footer" width="100%" alt="Footer" />
 
 </div>
-
----
-
-<div align="center">
-
-### ⭐ If you like my work, consider starring my repositories!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=10B981&height=120&section=footer"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=OTIENO272&theme=github-compact&bg_color=0d1117&hide_border=true&color=10B981&line=10B981&point=34D399&area=true"/>
-
-</div>
-
----
