@@ -84,13 +84,15 @@ A university-focused digital platform integrating mobile experiences with backen
 
 ## GitHub Activity
 
-These cards are generated from GitHub's API by this repository's workflow and refreshed daily. They are stored in this repository, so the profile does not depend on third-party card services.
+These cards are generated from GitHub's API by this repository's workflow and refreshed daily. They are stored in this repository rather than served by third-party card services.
 
 <div align="center">
 
 <img src="./assets/github-stats.svg" alt="GitHub profile statistics" />
 
 <img src="./assets/top-languages.svg" alt="Most-used programming languages across public repositories" />
+
+<img src="./assets/contribution-streak.svg" alt="GitHub contribution streak and activity" />
 
 </div>
 
