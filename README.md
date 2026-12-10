@@ -84,13 +84,13 @@ A university-focused digital platform integrating mobile experiences with backen
 
 ## GitHub Activity
 
+These cards are generated from GitHub's API by this repository's workflow and refreshed daily. They are stored in this repository, so the profile does not depend on third-party card services.
+
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=OTIENO272&show_icons=true&theme=github_dark&hide_border=true)
+<img src="./assets/github-stats.svg" alt="GitHub profile statistics" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=OTIENO272&layout=compact&theme=github_dark&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=OTIENO272&theme=github-dark-blue&hide_border=true)
+<img src="./assets/top-languages.svg" alt="Most-used programming languages across public repositories" />
 
 </div>
 
