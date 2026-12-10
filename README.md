@@ -1,329 +1,136 @@
-
-
-
- <div align="center">
-
-# 👋 Hi, I'm Victor Odhiambo
-
-
-### Tech Enthusiast
-
-<img src="https://readme-typing-svg.vercel.app?font=Space+Mono&weight=600&size=18&duration=3500&pause=1000&color=10B981&center=true&vCenter=true&width=700&lines=Building+Scalable+Software;AI+%26+Machine+Learning+Developer;Full-Stack+Web+Engineer;Android+Application+Developer;Cybersecurity+Enthusiast;Always+Learning+Something+New" />
-
-<br>
-
-[![Profile Views](https://komarev.com/ghpvc/?username=OTIENO272&label=Profile+Views&color=10B981&style=flat-square)](https://github.com/OTIENO272)
-[![Followers](https://img.shields.io/github/followers/OTIENO272?style=flat-square&logo=github&color=10B981)](https://github.com/OTIENO272?tab=followers)
-[![Stars](https://img.shields.io/github/stars/OTIENO272?affiliations=OWNER&style=flat-square&logo=github&color=10B981)](https://github.com/OTIENO272)
-[![Open To Work](https://img.shields.io/badge/Open%20to-Work-10B981?style=flat-square&logo=linkedin&logoColor=white)](mailto:otieno272@gmail.com)
-
-</div>
-
----
-
-# 💫 About Me
-
-```javascript
-const victor = {
-    role: "AI & Full-Stack Software Engineer",
-
-    currentlyLearning: [
-        "Artificial Intelligence",
-        "Machine Learning",
-        "Deep Learning",
-        "Cloud Engineering"
-    ],
-
-    languages: [
-        "JavaScript",
-        "TypeScript",
-        "Python",
-        "Java",
-        "Kotlin",
-        "PHP",
-        "C#"
-    ],
-
-    interests: [
-        "Software Engineering",
-        "Artificial Intelligence",
-        "Cybersecurity",
-        "Android Development",
-        "Game Development"
-    ],
-
-    hobbies: [
-        "Gaming",
-        "Open Source",
-        "Learning New Technologies"
-    ],
-
-    motto: "Build • Break • Learn • Improve"
-};
-```
-
----
-
-# 🚀 What I'm Working On
-
-- 🤖 Building AI-powered applications
-- 📱 Developing Android applications using Kotlin
-- 🌐 Creating scalable full-stack web systems
-- ☁️ Learning cloud-native architecture
-- 🔐 Exploring offensive and defensive cybersecurity
-- 📚 Contributing to open-source projects
-
----
-
-# 🛠 Tech Stack
-
-## Frontend
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,tailwind,bootstrap,nextjs" />
-
-</p>
-
-## Backend
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,python,php,java,spring" />
-
-</p>
-
-## Mobile
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java,firebase" />
-
-</p>
-
-## Databases
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,supabase" />
-
-</p>
-
-## Cloud & DevOps
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,github,nginx" />
-
-</p>
-
-## Design & Tools
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=figma,postman,vscode,blender,unity,unreal" />
-
-</p>
-
----
-
-# 📊 GitHub Statistics
-![OTIENO272's Stats](https://github-readme-stats.vercel.app/api?username=OTIENO272&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
-![OTIENO272's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=OTIENO272&theme=vue-dark&show_icons=true&hide_border=true&layout=compact)
-
----
-
-# 🔥 Contribution Streak
-
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=OTIENO272&theme=github-dark-blue&hide_border=true&background=0d1117&ring=10B981&fire=10B981&currStreakLabel=10B981"/>
+# Hi, I'm Victor Odhiambo
+
+**AI & Full-Stack Software Engineer**
+
+Building practical software across AI, full-stack development, Android, cloud, and cybersecurity.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-odhiambo-58163a3b8)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/OTIENO272)
+[![Portfolio](https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=google-chrome&logoColor=white)](https://otieno272.github.io/portfolioupdate/)
+[![Email](https://img.shields.io/badge/Email-10B981?style=for-the-badge&logo=gmail&logoColor=white)](mailto:otieno272@gmail.com)
 
 </div>
 
----
+## About
 
-# 📈 Contribution Graph
-# 🏆 GitHub Trophies
+I am a software engineer focused on building scalable, useful products with a strong emphasis on clean architecture and real-world impact.
 
-<div align="center">
+My interests include:
 
-<img src="https://github-profile-trophy.vercel.app/?username=OTIENO272&theme=darkhub&no-frame=true&no-bg=true&margin-w=12&column=4"/>
+- Artificial intelligence and machine learning
+- Full-stack web development
+- Android application development
+- Cloud-native and distributed systems
+- Cybersecurity and ethical hacking
+- Open-source contribution
 
-</div>
+## Current Focus
 
----
+- Building AI-powered applications
+- Developing Android applications with Kotlin
+- Designing scalable full-stack systems
+- Learning cloud architecture and Kubernetes
+- Exploring offensive and defensive cybersecurity
+- Improving software engineering and system design fundamentals
 
-# 🚀 Featured Projects
+## Featured Projects
 
-## 🏥 TibaHub
+### TibaHub
 
 A full-stack hospital management platform designed to streamline healthcare operations and improve information management.
 
-Technologies: Python • FastAPI • PostgreSQL • React • TypeScript • Docker
+**Technology:** Python · FastAPI · PostgreSQL · React · TypeScript · Docker
 
-## 🎓 ChuoHub
+### ChuoHub
 
 A university-focused digital platform integrating mobile experiences with backend services.
 
-Technologies: Java• Python • FastAPI • MySQL
+**Technology:** Java · Python · FastAPI · MySQL
 
+## Tech Stack
 
+### Languages
 
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
+### Frameworks and Libraries
 
----
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
-# 📈 Professional Skills
+### Databases and Cloud
 
-| Skill | Level |
-|:-----------------------------|:------------------------------------:|
-| 🌐 Frontend Development | █████████░ 90% |
-| ⚙️ Backend Development | █████████░ 90% |
-| 📱 Android Development | ████████░░ 80% |
-| 🤖 Artificial Intelligence | ███████░░░ 70% |
-| 🔐 Cybersecurity | ███████░░░ 70% |
-| ☁️ Cloud Computing | ███████░░░ 70% |
-| 🗄 Database Design | █████████░ 90% |
-| 🎮 Game Development | ██████░░░░ 60% |
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
----
+### Tools
 
-# 🌱 Currently Learning
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+## GitHub Activity
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=OTIENO272&show_icons=true&theme=github_dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=OTIENO272&layout=compact&theme=github_dark&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=OTIENO272&theme=github-dark-blue&hide_border=true)
+
+</div>
+
+## 2026 Goals
+
+- Contribute to established open-source projects
+- Ship production-ready AI applications
+- Publish Android applications
+- Complete AWS cloud certifications
+- Launch a SaaS platform
+- Collaborate with developers worldwide
+
+## Development Environment
 
 ```text
-✓ Artificial Intelligence
-
-✓ Machine Learning
-
-✓ Deep Learning
-
-✓ Cloud Architecture
-
-✓ Kubernetes
-
-✓ Docker
-
-✓ Advanced System Design
-
-✓ Ethical Hacking
-```
-
----
-
-# 🎯 2026 Goals
-
-- ✅ Contribute to major Open Source projects
-- 🤖 Build production-ready AI applications
-- 📱 Publish Android apps on Google Play
-- ☁️ Earn AWS Cloud certifications
-- 🚀 Launch a SaaS platform
-- 🌍 Collaborate with developers worldwide
-
----
-
-# 📊 Weekly Development Focus
-
-```text
-Backend Development      ████████████░░░░ 75%
-
-Frontend Development     ██████████░░░░░░ 65%
-
-Android Development      ████████░░░░░░░░ 55%
-
-Machine Learning         ███████░░░░░░░░░ 45%
-
-Cybersecurity            ██████░░░░░░░░░░ 40%
-```
-
----
-
-# 💻 Development Environment
-
-```yaml
-OS: Ubuntu Linux
-
-Editor: VS Code
-
+OS: Ubuntu / Linux
+Editor: Visual Studio Code
 Terminal: Bash
-
 Browser: Firefox
-
-Version Control: Git
-
-Containerization: Docker
-
+Version control: Git
+Containers: Docker
 Cloud: AWS
-
 Database: PostgreSQL
-
-API Testing: Postman
+API testing: Postman
 ```
 
----
+## Connect
 
-# 🏅 Certifications (In Progress)
+Open to software engineering opportunities, meaningful collaborations, open-source work, and community projects.
 
-- 🎓 AWS Cloud Practitioner
-- 🤖 Machine Learning Specialization
-- 🔐 Google Cybersecurity Professional Certificate
-- ☁️ Docker & Kubernetes
-- 📱 Advanced Android Development
-
----
-
-# 🤝 Let's Connect
+- Email: [otieno272@gmail.com](mailto:otieno272@gmail.com)
+- LinkedIn: [Victor Odhiambo](https://www.linkedin.com/in/victor-odhiambo-58163a3b8)
+- GitHub: [@OTIENO272](https://github.com/OTIENO272)
+- X: [@OtienoVictor](https://twitter.com/OtienoVictor)
+- Portfolio: [otieno272.github.io/portfolioupdate](https://otieno272.github.io/portfolioupdate/)
 
 <div align="center">
 
-<a href="mailto:otieno272@gmail.com">
-<img src="https://img.shields.io/badge/Email-10B981?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+**Build. Break. Learn. Improve.**
 
-<a href="https://linkedin.com/in/victor-odhiambo-58163a3b8">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://github.com/OTIENO272">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://twitter.com/OtienoVictor">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x"/>
-</a>
-
-<a href="https://otieno272.github.io/portfolioupdate/">
-<img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=10B981&height=120&section=footer)
 
 </div>
-
----
-
-# 💬 Favorite Quote
-
-<div align="center">
-
-> **"First, solve the problem. Then, write the code."**  
-> — John Johnson
-
-</div>
-
----
-
-<div align="center">
-
-### ⭐ If you like my work, consider starring my repositories!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=10B981&height=120&section=footer"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=OTIENO272&theme=github-compact&bg_color=0d1117&hide_border=true&color=10B981&line=10B981&point=34D399&area=true"/>
-
-</div>
-
----
-debug me the README study my profile and correct
