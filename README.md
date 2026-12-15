@@ -94,6 +94,8 @@ These cards are served by GitHub profile-card services and update as their data 
 
 <img src="https://streak-stats.demolab.com?user=OTIENO272&amp;theme=default" alt="GitHub contribution streak and activity" />
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=OTIENO272&amp;theme=github-compact&amp;hide_border=true&amp;area=true" alt="GitHub contribution graph" />
+
 </div>
 
 ## 2026 Goals
